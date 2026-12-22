@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Viral Video Prompts + Skills: 20 Hooks, Retention and AI Video Prompts</title>
+<meta name="description" content="Interactive portal with a 3D animated creator character visualising the 20 best viral video skills and copy-paste prompts: hooks, retention, loops, camera, sound, captions and CTA.">
+<link rel="canonical" href="https://viral-video-prompts-skills.vercel.app/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Viral Video Prompts + Skills">
+<meta property="og:title" content="20 Viral Video Prompts + Skills">
+<meta property="og:description" content="Hooks, retention loops, camera prompts, sound sync and copy-paste templates that make videos impossible to scroll past. Interactive 3D portal.">
+<meta property="og:url" content="https://viral-video-prompts-skills.vercel.app/">
+<meta property="og:image" content="https://viral-video-prompts-skills.vercel.app/og-image.jpg"><meta property="og:image:secure_url" content="https://viral-video-prompts-skills.vercel.app/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="20 viral video prompts and skills with a play button">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="20 Viral Video Prompts + Skills">
+<meta name="twitter:description" content="Copy-paste hooks, retention prompts and AI video skills, visualised by an interactive 3D creator character.">
+<meta name="twitter:image" content="https://viral-video-prompts-skills.vercel.app/og-image.jpg">
+<meta name="twitter:image:alt" content="20 viral video prompts and skills">
+<style>
+:root{--bg:#0b0618;--panel:#17102e;--panel2:#20163f;--text:#fff;--mut:#c9c2e8;--pink:#ff2e88;--yellow:#ffe93d;--cyan:#37e6ff;--line:rgba(255,255,255,.14)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 85% -5%,rgba(255,46,136,.35),transparent 60%),radial-gradient(800px 500px at 0% 20%,rgba(55,230,255,.18),transparent 55%),var(--bg);color:var(--text)}
+a{color:var(--cyan)} .wrap{max-width:1180px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:20;background:rgba(11,6,24,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;align-items:center;justify-content:space-between;padding:14px 20px}
+.logo{font-weight:950;letter-spacing:.02em}.logo span{color:var(--yellow)}
+.navlinks{display:flex;gap:16px;flex-wrap:wrap}.navlinks a{color:var(--mut);text-decoration:none;font-weight:700;font-size:14px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;padding:54px 0 34px}
+.kicker{display:inline-block;background:var(--yellow);color:#17102e;font-weight:950;border-radius:999px;padding:7px 13px;text-transform:uppercase;font-size:13px;letter-spacing:.06em}
+h1{font-size:clamp(42px,7vw,82px);line-height:.95;margin:18px 0}h1 .pink{color:var(--pink)}h1 .yel{color:var(--yellow)}
+.lead{color:var(--mut);font-size:19px;line-height:1.6}.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{background:var(--pink);color:#fff;border:0;border-radius:14px;padding:14px 20px;font-weight:900;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;border:1px solid var(--line);color:#fff}
+.stage{position:relative;background:linear-gradient(160deg,rgba(255,46,136,.22),rgba(32,22,63,.9));border:1px solid var(--line);border-radius:28px;min-height:560px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+#scene{width:100%;height:560px;display:block;cursor:grab}.speech{position:absolute;left:18px;right:18px;bottom:18px;background:rgba(10,6,24,.88);border:1px solid var(--line);border-radius:18px;padding:15px 17px;line-height:1.45}
+.speech b{color:var(--yellow)} .hint{position:absolute;top:14px;right:16px;background:rgba(0,0,0,.45);padding:7px 11px;border-radius:999px;color:var(--mut);font-size:13px}
+section{padding:44px 0}h2{font-size:clamp(30px,4.5vw,48px);margin:0 0 12px}.sub{color:var(--mut);line-height:1.65;max-width:820px}
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:22px}
+.tcard,.card{background:linear-gradient(165deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:19px}
+.tcard b{color:var(--yellow);font-size:22px}.tcard p,.card p{color:var(--mut);line-height:1.55}
+.tools{display:flex;gap:11px;flex-wrap:wrap;margin:22px 0}.tools input,.tools select,.builder input,.builder select{background:#0d0820;color:#fff;border:1px solid var(--line);border-radius:13px;padding:13px 14px;font-size:15px}
+.tools input{flex:1;min-width:220px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{cursor:pointer;transition:.18s;position:relative;overflow:hidden}.card:hover{transform:translateY(-3px);border-color:rgba(255,233,61,.55)}
+.card.active{border-color:var(--yellow);box-shadow:0 0 0 2px rgba(255,233,61,.25)}
+.num{position:absolute;right:16px;top:10px;font-size:36px;font-weight:950;color:rgba(255,255,255,.13)}
+.tag{display:inline-block;background:rgba(255,46,136,.18);border:1px solid rgba(255,46,136,.5);color:#ffb3d1;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.05em}
+.card h3{margin:12px 0 7px;font-size:21px;padding-right:42px}.power{height:9px;background:rgba(255,255,255,.12);border-radius:99px;overflow:hidden;margin:13px 0 6px}.power i{display:block;height:100%;background:linear-gradient(90deg,var(--pink),var(--yellow))}
+.small{color:var(--mut);font-size:13px}.prompt{background:#0a0618;border:1px solid var(--line);border-radius:14px;padding:13px;color:#e9e4ff;line-height:1.55;white-space:pre-wrap;font-size:14px}
+.copy{margin-top:12px;background:var(--yellow);color:#17102e;border:0;border-radius:11px;padding:10px 14px;font-weight:950;cursor:pointer}
+.detail{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+.builder{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:20px 0}
+.repos{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.repos a{background:#120b28;border:1px solid var(--line);border-radius:999px;padding:10px 14px;text-decoration:none;font-weight:800;color:#fff}
+.note{background:rgba(255,233,61,.1);border:1px solid rgba(255,233,61,.4);border-radius:18px;padding:18px;line-height:1.6;color:#fff3b0}
+footer{border-top:1px solid var(--line);padding:30px 0 46px;color:var(--mut)}
+@media(max-width:860px){.hero,.detail{grid-template-columns:1fr}.stage{min-height:500px}#scene{height:500px}.navlinks{display:none}}
+</style></head><body>
+<nav><div class="wrap"><div class="logo">VIRAL<span>•</span>VIDEO<span>•</span>SKILLS</div><div class="navlinks"><a href="#anatomy">Anatomy</a><a href="#skills">20 Skills</a><a href="#builder">Prompt Builder</a><a href="#sources">GitHub Sources</a></div></div></nav>
+<div class="wrap">
+<header class="hero">
+<div>
+<span class="kicker">20 prompts + skills</span>
+<h1>Make videos <span class="pink">impossible</span> to <span class="yel">scroll past.</span></h1>
+<p class="lead">The prompts and skills behind viral short videos, visualised by a 3D creator character. Pick any skill below and watch him act it out: hook, retention loop, camera move, sound sync, loop ending and more.</p>
+<div class="btns"><a class="btn" href="#skills">Explore the 20 skills</a><a class="btn alt" href="#builder">Build my prompt</a></div>
+<p class="small">Honest note: no prompt can guarantee virality. These stack the odds: stop the scroll, open a loop, pay it off, earn the save, share and rewatch.</p>
+</div>
+<div class="stage"><canvas id="scene" aria-label="Interactive 3D animated creator character"></canvas><div class="hint">Drag to rotate • Click a skill</div>
+<div class="speech" id="speech"><b>Creator:</b> Pick a skill below. I will act it out and give you the exact prompt to copy.</div></div>
+</header>
+
+<section id="anatomy"><h2>The viral anatomy</h2><p class="sub">Every strong short shares the same skeleton. The 20 skills below plug into these five moments.</p>
+<div class="timeline">
+<div class="tcard"><b>0-2s</b><h3>Stop the scroll</h3><p>Pattern interrupt, outcome first, triple-stacked hook: said, seen and on-screen text say the same promise.</p></div>
+<div class="tcard"><b>2-5s</b><h3>Confirm the promise</h3><p>Show proof fast. The brain decides: worth my time or swipe.</p></div>
+<div class="tcard"><b>5-15s</b><h3>Payoff beats</h3><p>A reveal, twist or value drop every 2-4 seconds. No dead air.</p></div>
+<div class="tcard"><b>Midpoint</b><h3>Rehook</h3><p>New stakes, countdown or pattern interrupt exactly where attention dips.</p></div>
+<div class="tcard"><b>Ending</b><h3>Loop + action</h3><p>Close the loop, mirror the first frame, ask for one action: save, share or comment.</p></div>
+</div></section>
+
+<section id="skills"><h2>The 20 best viral skills + prompts</h2>
+<p class="sub">Search, filter, click a card to make the 3D character visualise it, then copy the prompt into your local LLM, Claude, ChatGPT or video model.</p>
+<div class="tools"><input id="q" type="search" placeholder="Search hook, retention, camera, loop...">
+<select id="cat"><option value="">All categories</option><option>Hook</option><option>Retention</option><option>Story</option><option>Visual</option><option>Audio</option><option>Growth</option></select></div>
+<p class="small" id="count"></p><div class="grid" id="grid"></div>
+<div class="detail">
+<div class="card" style="cursor:default"><span class="tag" id="dCat">Hook</span><h3 id="dTitle">Triple-Stack Hook</h3><p id="dWhy"></p><p><b>Example:</b> <span id="dExample"></span></p><p class="small">Source skill repo: <a id="dSource" target="_blank" rel="noopener"></a></p></div>
+<div class="card" style="cursor:default"><h3>Copy-paste prompt</h3><div class="prompt" id="dPrompt"></div><button class="copy" id="copyBtn">Copy prompt</button></div>
+</div></section>
+
+<section id="builder"><h2>Prompt builder</h2><p class="sub">Fill your topic once. The selected skill prompt becomes ready to paste.</p>
+<div class="builder">
+<input id="bTopic" placeholder="Topic, e.g. free local AI video" value="free local AI video">
+<input id="bAudience" placeholder="Audience, e.g. creators" value="creators">
+<input id="bOutcome" placeholder="Outcome, e.g. make unlimited videos" value="make unlimited videos">
+<select id="bPlatform"><option>TikTok</option><option>YouTube Shorts</option><option>Instagram Reels</option><option>X video</option></select>
+</div>
+<div class="prompt" id="built"></div><button class="copy" id="copyBuilt">Copy built prompt</button></section>
+
+<section id="sources"><h2>GitHub skill sources</h2>
+<p class="sub">Researched mostly on GitHub agent-skill and video repos. Open them to install the full skill packs.</p>
+<div class="repos" id="repos"></div>
+<div class="note" style="margin-top:22px"><strong>The stack that works:</strong> one hook skill + one retention skill + one visual prompt skill + one editing skill. Test 3 different hooks for the same video, keep the winner, and never promise what the video does not pay off.</div>
+</section>
+</div>
+<footer><div class="wrap">Viral Video Prompts + Skills • Interactive 3D portal • Share this page and the card shows automatically.</div></footer>
+
+<script>
+const GH="https://github.com/";
+const skills=[
+{n:"Triple-Stack Hook",c:"Hook",p:98,why:"The opening works in three channels at once: spoken line, visual action and on-screen text all carry the same promise, so it survives sound-off scrolling.",ex:"Hold up... FREE AI video with unlimited access?",src:"andrew4522-cr/instagram-tiktok-agent-skill",act:"wave",col:0xff2e88,say:"Said, seen, and text. Same promise, three channels. That is how you stop the thumb.",prompt:"Write a 0-3s triple-stacked hook for [TOPIC] for [AUDIENCE] on [PLATFORM]. Give me: 1) spoken line under 9 words, 2) visual action for frame one, 3) on-screen text under 6 words. All three must promise [OUTCOME]. Score each version 0-100 and give 3 versions."},
+{n:"Pattern Interrupt",c:"Hook",p:96,why:"Break reality in frame one: impossible scale, reverse motion, sudden zoom or a sound that does not belong. The brain must look again.",ex:"A phone grows to building size, then shrinks into a hand.",src:"rediumvex/ai-video-generator-claude",act:"spin",col:0x37e6ff,say:"Break the pattern. If frame one looks normal, the scroll wins.",prompt:"Create a pattern-interrupt opening for a video about [TOPIC]. First 2 seconds: one impossible visual, one unexpected sound, one bold text line. Then reveal how it leads to [OUTCOME] for [AUDIENCE]. Give the full AI video prompt with timing, camera and sound."},
+{n:"Curiosity Gap + Open Loop",c:"Hook",p:95,why:"Open a question the brain needs to close, then delay the answer with payoff beats. Unfinished loops nag viewers to stay.",ex:"Nobody tells you this about free AI video...",src:"coopersimson96/ai-content-system",act:"point",col:0xffe93d,say:"Open the loop early. Close it late. That gap is retention.",prompt:"Write 5 curiosity-gap hooks for [TOPIC] aimed at [AUDIENCE]. Each opens a loop about [OUTCOME] without giving the answer. Then outline the video so the loop closes only in the final 3 seconds, with a payoff beat every 3 seconds."},
+{n:"Outcome First / Before-After",c:"Hook",p:94,why:"Show the transformation result in the first frame, then rewind. Viewers stay to learn how the result happened.",ex:"This video was made with zero credits. Watch how.",src:"nestyme/awesome-prompts",act:"jump",col:0x7CFF6B,say:"Result first. Explanation second. Proof beats promises.",prompt:"Design an outcome-first short about [TOPIC]. Frame one shows the finished [OUTCOME]. Then structure: rewind, 3 steps, biggest mistake, final reveal. Write spoken lines, visuals and on-screen text second by second for [PLATFORM]."},
+{n:"Contrarian: Stop Doing X",c:"Hook",p:92,why:"Challenge a common habit and name the cost. Loss framing pulls harder than gain framing.",ex:"Stop paying per AI video. Your PC can do it free.",src:"novryanda/agentic-marketing",act:"shake",col:0xff7847,say:"Stop doing the expensive thing. Name the cost in one line.",prompt:"Write a contrarian hook script: Stop doing [common habit] if you want [OUTCOME]. Target [AUDIENCE], topic [TOPIC]. Give the hook, the hidden cost, the better method in 3 steps, and a save-worthy ending line."},
+{n:"POV Pain Callout",c:"Hook",p:90,why:"Self-relevance wins: when viewers feel the video is literally about them, they stop and comment.",ex:"POV: you found the free tool before everyone else.",src:"nestyme/awesome-prompts",act:"point",col:0xff2e88,say:"Make them say: that is literally me.",prompt:"Write 5 POV hooks for [AUDIENCE] who struggle with [TOPIC]. Each hook: POV line, facial/visual reaction, first demo shot, and the payoff that delivers [OUTCOME]. Keep each under 15 seconds."},
+{n:"Specificity Drop",c:"Hook",p:89,why:"Exact numbers feel true. A precise figure, time or cost beats vague hype and earns trust fast.",ex:"152,260 stars. This free tool runs on your PC.",src:"Jakeschincariol/youtube-agent-skill",act:"wave",col:0x37e6ff,say:"Specific beats vague. Numbers make people believe.",prompt:"Rewrite this idea with specificity: [TOPIC] for [AUDIENCE]. Add one exact number, one exact time, and one exact cost saved. Produce 5 hooks that promise [OUTCOME] with proof, plus the evidence line I should show on screen."},
+{n:"Late Discovery / FOMO",c:"Growth",p:88,why:"Disbelief plus fear of missing out: the viewer feels late to a secret everyone else is about to find.",ex:"Why am I only finding this free site now?",src:"nestyme/awesome-prompts",act:"jump",col:0xffe93d,say:"Late discovery creates urgency without fake hype.",prompt:"Write a late-discovery script for [TOPIC]: shocked opening line, quick proof demo, who it helps ([AUDIENCE]), how to get [OUTCOME], and a bookmark CTA. 20 seconds, second-by-second visuals and text."},
+{n:"Cover-Hook Sync",c:"Growth",p:87,why:"Cover, title and first 3 seconds must make one promise. Mismatch is a top cause of instant swipe-aways.",ex:"Cover: FREE UNLIMITED AI VIDEO. Hook says the same.",src:"andrew4522-cr/instagram-tiktok-agent-skill",act:"point",col:0x7CFF6B,say:"Cover and hook are one promise. Never split them.",prompt:"Audit my packaging for [TOPIC]: cover text, title, first spoken line and first frame. Check they promise the same [OUTCOME] to [AUDIENCE] with no duplicated words. Rewrite all four as one synced set, 3 options."},
+{n:"Second-by-Second Beat Script",c:"Retention",p:95,why:"Plan visual, spoken audio and on-screen text together, with a pattern interrupt every 3-4 seconds. No dead air, no drift.",ex:"0-2 hook, 2-5 proof, 5-9 step, 9-13 twist, 13-15 loop.",src:"andrew4522-cr/instagram-tiktok-agent-skill",act:"dance",col:0xff2e88,say:"Every beat raises the question, raises stakes, or pays off.",prompt:"Write a second-by-second script for a 30s [PLATFORM] video on [TOPIC] for [AUDIENCE]. Columns: time, visual/B-roll, spoken audio, on-screen text. Pattern interrupt every 3.5 seconds. End by delivering [OUTCOME] and looping to frame one."},
+{n:"Retention Drop-Off Doctor",c:"Retention",p:91,why:"Read the retention graph like a diagnosis: hook leak, midpoint cliff, slow slide. Fix the exact second people leave.",ex:"62% left at 0:04, so the proof moves to 0:02.",src:"Jakeschincariol/youtube-agent-skill",act:"shake",col:0xff7847,say:"Do not guess. Find the second they leave and fix that beat.",prompt:"Act as a retention doctor. I will paste my retention data and transcript for a video on [TOPIC]. Find the hook leak, biggest cliff and slow slide. Tell me what I was saying at each drop and rewrite those beats to protect [OUTCOME]."},
+{n:"Variable Reward Countdown",c:"Retention",p:90,why:"Unpredictable payoffs keep brains watching: countdowns, ranked reveals and verdicts where the best comes last.",ex:"Number 3 is free. Number 1 broke the internet.",src:"Deepak-ai-93/deepak-skill",act:"dance",col:0x37e6ff,say:"Rank it, count it down, save the best for last.",prompt:"Turn [TOPIC] into a countdown video for [AUDIENCE]: 5 items ranked weakest to strongest, each with a 3-second payoff, a tease before number 1, and a final reveal delivering [OUTCOME]. Write hooks between each item."},
+{n:"Mid-Video Rehook",c:"Retention",p:89,why:"Attention dips in the middle. A new stake, twist or question at the dip resets the clock.",ex:"But wait, the free part is not even the best part.",src:"Deepak-ai-93/deepak-skill",act:"spin",col:0xffe93d,say:"Rehook at the dip. New stakes, new question.",prompt:"Write 5 mid-video rehooks for a video on [TOPIC] at the halfway point. Each raises stakes for [AUDIENCE], opens a second loop about [OUTCOME], and uses a visual or sound pattern interrupt. Place them in a full beat outline."},
+{n:"Loop Ending",c:"Retention",p:93,why:"Last frame mirrors the first, so the video replays seamlessly. Rewatches count as fresh views and push reach.",ex:"...and that is why this free site changes everything. Hold up...",src:"Deepak-ai-93/deepak-skill",act:"spin",col:0x7CFF6B,say:"End where you began. The loop does the replaying.",prompt:"Write a loop ending for a short on [TOPIC]. The final sentence must flow grammatically into the opening hook, and the final frame must mirror frame one. Give hook, ending, and the exact cut point for [PLATFORM]."},
+{n:"Sound-Visual Sync",c:"Audio",p:88,why:"Sound is half the hook: bass hit on the reveal, whoosh on the cut, silence before the payoff. Sync every beat.",ex:"Silence... click... bass hit on FREE.",src:"rediumvex/ai-video-generator-claude",act:"dance",col:0xff2e88,say:"Hear the hook before you understand it.",prompt:"Design sound for a 15s video on [TOPIC]: ambient layer, impact hits, whooshes, silence beats and music, each timestamped to a visual beat. The biggest hit lands on the [OUTCOME] reveal for [AUDIENCE]."},
+{n:"Camera Direction Prompt",c:"Visual",p:90,why:"Named camera moves make AI video feel directed: dolly in, orbit, whip pan, snap zoom, rack focus. Motion holds eyes.",ex:"Snap zoom to the free button, orbit reveal of the studio.",src:"rediumvex/ai-video-generator-claude",act:"orbit",col:0x37e6ff,say:"Direct the camera like a film, not a slideshow.",prompt:"Write an AI video prompt for [TOPIC] with exact camera direction per second: opening snap zoom, dolly, orbit, rack focus and final hero shot. Include subject, action, lighting, sound and the [OUTCOME] reveal. 9:16, 15 seconds."},
+{n:"Lighting + Mood Preset",c:"Visual",p:84,why:"A repeatable lighting preset becomes a recognisable brand: neon contrast, golden hour, silhouette, three-point studio.",ex:"Purple-blue LED studio, yellow title, instant recognition.",src:"rediumvex/ai-video-generator-claude",act:"wave",col:0xffe93d,say:"Same light every video. Recognition is a growth hack.",prompt:"Create a reusable lighting and mood preset for my [TOPIC] videos for [AUDIENCE]: key light, background, colour palette, contrast, and negative prompt. Then apply it to 3 scene prompts that show [OUTCOME]."},
+{n:"Sound-Off Captions",c:"Retention",p:92,why:"Most mobile viewers start muted. Big captions, one idea per line, highlighted keywords keep the story readable in silence.",ex:"FREE. NO CREDITS. RUNS ON YOUR PC.",src:"kajisho5/ffmpeg-skill",act:"point",col:0x7CFF6B,say:"If it works muted, it works everywhere.",prompt:"Turn this script idea about [TOPIC] into sound-off captions: max 4 words per line, keyword highlighted, one idea per caption, timed to beats. Also write the visual that must appear with each caption so [AUDIENCE] gets [OUTCOME] muted."},
+{n:"Save + Share CTA",c:"Growth",p:89,why:"Saves and shares beat likes. Ask for one specific action tied to future value, not generic engagement bait.",ex:"Bookmark this before everyone finds out.",src:"Vossy/ai-video-agent",act:"jump",col:0xff7847,say:"One action only. Bookmark beats like.",prompt:"Write 5 ending CTAs for a video on [TOPIC] that earn saves and shares from [AUDIENCE]: bookmark for later, send to one friend, comment a keyword. Each must connect to [OUTCOME] and sound natural, not begging."},
+{n:"Outlier Research + 3-Hook Test",c:"Growth",p:94,why:"Study videos that beat their own channel median, steal the skeleton, then test 3 hooks promising different emotions.",ex:"Curiosity vs utility vs conflict. Keep the winner.",src:"Jakeschincariol/youtube-agent-skill",act:"orbit",col:0xff2e88,say:"Test three emotions. Data picks the hook, not taste.",prompt:"Research plan for [TOPIC] on [PLATFORM]: find outlier videos that beat their channel median, extract hook skeleton, format and payoff timing. Then write 3 hook versions for [AUDIENCE] promising curiosity, utility and conflict around [OUTCOME], with a test plan."}
+];
+let selected=0;
+const grid=document.getElementById("grid");
+function render(){
+ const q=document.getElementById("q").value.toLowerCase(), cat=document.getElementById("cat").value;
+ const rows=skills.map((s,i)=>({...s,i})).filter(s=>(!cat||s.c===cat)&&(!q||(s.n+s.c+s.why+s.ex).toLowerCase().includes(q)));
+ document.getElementById("count").textContent="Showing "+rows.length+" of 20 skills";
+ grid.innerHTML=rows.map(s=>'<article class="card '+(s.i===selected?'active':'')+'" data-i="'+s.i+'"><div class="num">'+(s.i+1)+'</div><span class="tag">'+s.c+'</span><h3>'+s.n+'</h3><p>'+s.why+'</p><div class="power"><i style="width:'+s.p+'%"></i></div><div class="small">Viral power '+s.p+'/100 • Click to visualise</div></article>').join("");
+ document.querySelectorAll(".card[data-i]").forEach(el=>el.onclick=()=>select(+el.dataset.i,true));
+}
+function builtPrompt(){
+ const s=skills[selected];
+ return s.prompt.replaceAll("[TOPIC]",document.getElementById("bTopic").value||"[TOPIC]")
+ .replaceAll("[AUDIENCE]",document.getElementById("bAudience").value||"[AUDIENCE]")
+ .replaceAll("[OUTCOME]",document.getElementById("bOutcome").value||"[OUTCOME]")
+ .replaceAll("[PLATFORM]",document.getElementById("bPlatform").value);
+}
+function select(i,scroll){
+ selected=i; const s=skills[i];
+ document.getElementById("dCat").textContent=s.c;
+ document.getElementById("dTitle").textContent=(i+1)+". "+s.n;
+ document.getElementById("dWhy").textContent=s.why;
+ document.getElementById("dExample").textContent=s.ex;
+ document.getElementById("dPrompt").textContent=s.prompt;
+ const a=document.getElementById("dSource"); a.textContent=s.src; a.href=GH+s.src;
+ document.getElementById("speech").innerHTML="<b>Creator:</b> "+s.say;
+ document.getElementById("built").textContent=builtPrompt();
+ if(window.actSkill) window.actSkill(s);
+ render();
+}
+document.getElementById("q").oninput=render;
+document.getElementById("cat").onchange=render;
+["bTopic","bAudience","bOutcome","bPlatform"].forEach(id=>document.getElementById(id).oninput=()=>document.getElementById("built").textContent=builtPrompt());
+function copyText(t,btn){navigator.clipboard.writeText(t).then(()=>{btn.textContent="Copied ✓";setTimeout(()=>btn.textContent=btn.id==="copyBtn"?"Copy prompt":"Copy built prompt",1400)})}
+document.getElementById("copyBtn").onclick=e=>copyText(skills[selected].prompt,e.target);
+document.getElementById("copyBuilt").onclick=e=>copyText(builtPrompt(),e.target);
+const repos=["andrew4522-cr/instagram-tiktok-agent-skill","rediumvex/ai-video-generator-claude","Jakeschincariol/youtube-agent-skill","coopersimson96/ai-content-system","Deepak-ai-93/deepak-skill","nestyme/awesome-prompts","novryanda/agentic-marketing","Vossy/ai-video-agent","kajisho5/ffmpeg-skill","latent-spaces/brag","Leonxlnx/cinetic","heygen-com/hyperframes","OpenMontageInc/OpenMontage","zhouxiaoka/autoclip"];
+document.getElementById("repos").innerHTML=repos.map(r=>'<a target="_blank" rel="noopener" href="'+GH+r+'">'+r+'</a>').join("");
+select(0,false);
+</script>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from "three";
+const canvas=document.getElementById("scene");
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(42,1,.1,100); camera.position.set(0,1.7,8.2);
+scene.add(new THREE.AmbientLight(0xffffff,.75));
+const key=new THREE.DirectionalLight(0xffffff,2.2); key.position.set(3,5,4); scene.add(key);
+const rim=new THREE.PointLight(0xff2e88,18,12); rim.position.set(-3,2,2); scene.add(rim);
+const rim2=new THREE.PointLight(0x37e6ff,14,12); rim2.position.set(3,1,2); scene.add(rim2);
+const accent=new THREE.MeshStandardMaterial({color:0xff2e88,roughness:.35,metalness:.15,emissive:0x330011});
+const dark=new THREE.MeshStandardMaterial({color:0x1b1438,roughness:.45});
+const skin=new THREE.MeshStandardMaterial({color:0xf2b183,roughness:.6});
+const white=new THREE.MeshStandardMaterial({color:0xffffff,roughness:.35});
+const hero=new THREE.Group(); scene.add(hero);
+// body: creator hoodie
+const body=new THREE.Mesh(new THREE.CapsuleGeometry(.78,1.05,8,20),accent); body.position.y=.15; hero.add(body);
+const logo=new THREE.Mesh(new THREE.TorusGeometry(.34,.07,12,32),new THREE.MeshStandardMaterial({color:0xffe93d,emissive:0x554d00}));
+logo.position.set(0,.35,.78); hero.add(logo);
+const play=new THREE.Mesh(new THREE.ConeGeometry(.17,.34,3),new THREE.MeshStandardMaterial({color:0x17102e}));
+play.rotation.z=-Math.PI/2; play.position.set(.03,.35,.86); hero.add(play);
+// head
+const headG=new THREE.Group(); headG.position.y=1.72; hero.add(headG);
+const head=new THREE.Mesh(new THREE.SphereGeometry(.72,32,24),skin); headG.add(head);
+const cap=new THREE.Mesh(new THREE.SphereGeometry(.75,32,16,0,Math.PI*2,0,Math.PI*.48),dark); cap.position.y=.08; headG.add(cap);
+const brim=new THREE.Mesh(new THREE.CylinderGeometry(.72,.72,.07,32,1,false,0,Math.PI),accent);
+brim.rotation.y=Math.PI; brim.position.set(0,.34,.28); brim.scale.set(1,1,1.25); headG.add(brim);
+[-0.25,0.25].forEach(x=>{const eye=new THREE.Mesh(new THREE.SphereGeometry(.075,16,12),dark);eye.position.set(x,.05,.66);headG.add(eye);
+const glint=new THREE.Mesh(new THREE.SphereGeometry(.025,8,8),white);glint.position.set(x+.025,.09,.72);headG.add(glint);});
+const smile=new THREE.Mesh(new THREE.TorusGeometry(.22,.035,10,24,Math.PI),dark);
+smile.rotation.z=Math.PI; smile.position.set(0,-.18,.64); headG.add(smile);
+[-0.42,0.42].forEach(x=>{const cheek=new THREE.Mesh(new THREE.SphereGeometry(.11,14,10),new THREE.MeshStandardMaterial({color:0xff8fb8,roughness:.7}));cheek.scale.z=.35;cheek.position.set(x,-.14,.6);headG.add(cheek);});
+// headphones
+const band=new THREE.Mesh(new THREE.TorusGeometry(.76,.06,10,32,Math.PI),dark); band.position.y=.12; headG.add(band);
+[-0.74,0.74].forEach(x=>{const cup=new THREE.Mesh(new THREE.CylinderGeometry(.2,.2,.16,20),accent);cup.rotation.z=Math.PI/2;cup.position.set(x,0,0);headG.add(cup);});
+// arms with shoulder pivots
+function arm(side){
+ const g=new THREE.Group(); g.position.set(.78*side,.72,0); hero.add(g);
+ const a=new THREE.Mesh(new THREE.CapsuleGeometry(.19,.72,6,14),accent); a.position.y=-.48; g.add(a);
+ const hand=new THREE.Mesh(new THREE.SphereGeometry(.21,18,14),skin); hand.position.y=-1.02; g.add(hand);
+ g.rotation.z=side*.35; return g;
+}
+const armL=arm(-1), armR=arm(1);
+// phone in right hand
+const phone=new THREE.Group(); phone.position.set(0,-1.08,.18); armR.add(phone);
+const ph=new THREE.Mesh(new THREE.BoxGeometry(.42,.78,.06),dark); phone.add(ph);
+const screen=new THREE.Mesh(new THREE.PlaneGeometry(.36,.68),new THREE.MeshBasicMaterial({color:0x37e6ff})); screen.position.z=.035; phone.add(screen);
+const tri=new THREE.Mesh(new THREE.ConeGeometry(.11,.24,3),new THREE.MeshBasicMaterial({color:0xffffff}));
+tri.rotation.z=-Math.PI/2; tri.position.z=.045; phone.add(tri);
+// legs + shoes
+[-0.34,0.34].forEach(x=>{const leg=new THREE.Mesh(new THREE.CapsuleGeometry(.22,.55,6,14),dark);leg.position.set(x,-1.05,0);hero.add(leg);
+const shoe=new THREE.Mesh(new THREE.BoxGeometry(.42,.18,.72),white);shoe.position.set(x,-1.62,.12);hero.add(shoe);});
+// floating viral icons: hearts, stars, rings
+const floaters=[];
+for(let i=0;i<26;i++){
+ const geo=i%3===0?new THREE.TorusGeometry(.13,.045,8,20):new THREE.OctahedronGeometry(.13);
+ const mat=new THREE.MeshStandardMaterial({color:[0xff2e88,0xffe93d,0x37e6ff][i%3],emissive:0x222222,roughness:.3});
+ const m=new THREE.Mesh(geo,mat);
+ const a=i/26*Math.PI*2; m.position.set(Math.cos(a)*2.35,Math.sin(i*1.7)*1.5+.4,Math.sin(a)*1.15-.3);
+ scene.add(m); floaters.push(m);
+}
+const ring=new THREE.Mesh(new THREE.TorusGeometry(1.55,.045,10,64),new THREE.MeshStandardMaterial({color:0xffe93d,emissive:0x443d00}));
+ring.rotation.x=Math.PI/2.25; ring.position.y=-1.72; hero.add(ring);
+let action="wave", energy=1, targetEnergy=1, spinVel=0, drag=false,lastX=0,rotY=0;
+window.actSkill=s=>{action=s.act; accent.color.setHex(s.col); rim.color.setHex(s.col); targetEnergy=2.4; if(action==="spin"||action==="orbit") spinVel=.22; setTimeout(()=>targetEnergy=1,2200);};
+canvas.addEventListener("pointerdown",e=>{drag=true;lastX=e.clientX});
+addEventListener("pointerup",()=>drag=false);
+addEventListener("pointermove",e=>{if(drag){rotY+=(e.clientX-lastX)*.012;lastX=e.clientX}});
+function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);renderer.setPixelRatio(Math.min(devicePixelRatio,2));camera.aspect=w/h;camera.updateProjectionMatrix()}
+addEventListener("resize",resize); resize();
+const clock=new THREE.Clock();
+function tick(){
+ const t=clock.getElapsedTime(); energy+=(targetEnergy-energy)*.06;
+ hero.position.y=Math.sin(t*2.2)*.13*energy + (action==="jump"?Math.abs(Math.sin(t*5))*.35*energy:0);
+ hero.rotation.y=rotY+Math.sin(t*.7)*.14+spinVel; spinVel*=.96;
+ headG.rotation.z=Math.sin(t*1.8)*.07*energy;
+ headG.rotation.y=Math.sin(t*.9)*.18;
+ if(action==="wave"){armR.rotation.z=2.45+Math.sin(t*7)*.45*energy;armL.rotation.z=-.4}
+ else if(action==="point"){armR.rotation.z=1.35;armR.rotation.x=-.5;armL.rotation.z=-.5}
+ else if(action==="dance"){armR.rotation.z=2.2+Math.sin(t*6)*.6;armL.rotation.z=-2.2+Math.cos(t*6)*.6;hero.rotation.z=Math.sin(t*6)*.06}
+ else if(action==="shake"){armR.rotation.z=.8+Math.sin(t*9)*.25;armL.rotation.z=-.8-Math.sin(t*9)*.25;headG.rotation.y=Math.sin(t*8)*.25}
+ else{armR.rotation.z=.55+Math.sin(t*2.4)*.18*energy;armL.rotation.z=-.55-Math.sin(t*2.4)*.18*energy}
+ floaters.forEach((m,i)=>{m.rotation.x=t*(.6+i%4*.2);m.rotation.y=t*.8;m.position.y+=Math.sin(t*2+i)*.0018*energy});
+ ring.rotation.z=t*.7;
+ renderer.render(scene,camera); requestAnimationFrame(tick);
+}
+tick();
+</script></body></html>
