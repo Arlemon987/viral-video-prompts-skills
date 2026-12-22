@@ -8,6 +8,9 @@ Live site: https://viral-video-prompts-skills.vercel.app/
 - Viral anatomy timeline: hook, promise, payoff beats, rehook, loop ending
 - 20 skills: triple-stack hook, pattern interrupt, curiosity gap, outcome first, contrarian, POV pain, specificity, FOMO, cover-hook sync, beat script, retention doctor, countdown, rehook, loop ending, sound sync, camera direction, lighting preset, captions, save/share CTA, outlier research
 - Click a skill and the 3D character acts it out and changes colour
+- Every skill is expandable: use case, step by step, example, mistakes to avoid, expected output
+- Skill connection map: 20 clickable nodes with connected-skill chips on every card
+- Every card links directly to its GitHub skill repo
 - Prompt builder: topic, audience, outcome, platform
 - GitHub skill source repos
 
