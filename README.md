@@ -15,3 +15,6 @@ Live site: https://viral-video-prompts-skills.vercel.app/
 - GitHub skill source repos
 
 Share card included for X and Facebook. No prompt guarantees virality; these stack the odds.
+
+## Entry gate
+Visitors complete 3 steps before entering: share the post on X, paste their shared X post link, and follow @lemonar777. Unlock is saved on the device.
